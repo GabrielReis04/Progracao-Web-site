@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\Progracao-Web-site\\\\menustream\\\\src\\\\main\\\\java\\\\com\\\\api\\\\menustream\" -Recurse -Filter \"*.java\")",
+      "Bash(Select-Object FullName)"
+    ]
+  }
+}
